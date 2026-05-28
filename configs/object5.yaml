@@ -1,0 +1,9 @@
+path: /Users/dina/Documents/object-detection/data/object5
+train: images/train
+val: images/val
+names:
+  0: person
+  1: bottle
+  2: chair
+  3: laptop
+  4: cell phone

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.cache
+
+runs/
+*.pt
+*.onnx
+*.engine
+raw_dataset/
